@@ -1,0 +1,6 @@
+.env*
+*keypair*.json
+node_modules/
+__pycache__/
+transcripts*.tar.gz
+core*
